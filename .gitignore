@@ -24,3 +24,7 @@ __pycache__/
 # Optional: IDE files
 .vscode/
 .idea/
+venv/
+__pycache__/
+mlruns/
+*.pyc
